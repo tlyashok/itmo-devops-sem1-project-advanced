@@ -1,0 +1,9 @@
+/bin/
+*.log
+.env
+*.pem
+*.key
+/test_data.*
+/response.zip
+/project_sem
+/project_sem.exe
